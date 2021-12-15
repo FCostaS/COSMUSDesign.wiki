@@ -12,3 +12,5 @@
 - [Run swarm simulation example](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-simulation-example)
 - [Swarm navigation task analysis](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-navigation-task-analysis)
 
+**More information**
+- Publications
