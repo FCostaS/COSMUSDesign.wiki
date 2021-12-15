@@ -1,5 +1,3 @@
-# Install Custom Messages
-
 The project has some custom messages that need to be installed initially. They were created to avoid unnecessary data bundling and thus generate potential bottlenecks in the network.
 
 MATLAB 2020b works with ROS using Python 2.7 and Microsoft Visual C++ 2017, if these compilers are not installed on the machine, it will not be possible to install custom messages. Once these requirements are met, run the command:
