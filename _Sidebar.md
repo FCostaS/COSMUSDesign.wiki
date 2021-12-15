@@ -5,6 +5,7 @@
 - [Install Custom Messages in MATLAB](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
 
 **How to usage**
+- [Waypoint task](http:/)
 - [Run swarm simulation example](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-simulation-example)
 - [Swarm navigation task analysis](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-navigation-task-analysis)
 
