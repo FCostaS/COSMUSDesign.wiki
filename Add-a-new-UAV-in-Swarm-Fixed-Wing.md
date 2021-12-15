@@ -20,7 +20,7 @@ First, access the ROS launcher **~/catkin_ws/aircraft_gazebo/launch/cessna_swarm
 
 To add a new aircraft, it is only necessary to copy this section, using the same name that was defined in **ns**. The aircraft name is standardized in the form **uav + ID**, as the **aircraft_communication** package uses the aircraft's numbering **ID** to properly associate the aircraft and the odometric data of neighboring aircraft.
 
-You can define the initial position of the aircraft (X_0, Y_0, Z_0) in the sdf_spawner node, which takes the form **-x** X_0 **-y** Y_0 **-z** Z_0.
+You can define the initial position of the aircraft X0, Y0 and Z0 of aircraft, which takes the form **-x** X0 **-y** Y0 **-z** Z0.
 
 # Simulink model update
 Once the new aircraft is added to the simulator, just add its respective block in the Simulink model. To do this, initially, one of the existing blocks is copied (drawn in red).
