@@ -2,11 +2,11 @@
 
 **How to install**
 
-[Install Custom Messages in Matlab](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
+- [Install Custom Messages in Matlab](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
 
 **How to add**
 
-[Insert a new UAV in Swarm Simulation](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Add-a-new-UAV-in-Swarm-Fixed-Wing)
+- [Insert a new UAV in Swarm Simulation](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Add-a-new-UAV-in-Swarm-Fixed-Wing)
 
 **How to create**
 
