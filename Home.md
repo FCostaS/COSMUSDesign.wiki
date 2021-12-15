@@ -3,7 +3,7 @@ Welcome to the Swarm Fixed-Wing wiki!
 ![](https://i.ibb.co/hX057fJ/Swarm1.jpg)
 
 If you are using this simulator within the research for your publication, please take a look at the Publications page.
-- Installation instructions of specific ROS and Swarm-Fixed-Wing can be found [here](https://github.com/FCostaS/Swarm-Fixed-Wing#fixed-wing-uav-simulator).
+- Installation instructions of ROS/Gazebo and Swarm-Fixed-Wing can be found [here](https://github.com/FCostaS/Swarm-Fixed-Wing#fixed-wing-uav-simulator).
 
 # For Developers
 - Gazebo Topic Naming Conventions
