@@ -57,6 +57,6 @@ out = sim('Swarm', 'StartTime', '0', 'StopTime', sim_time, 'FixedStep',dt);
 ```
 > Note: Make sure you have run the command ```roslaunch aircraft_gazebo cessna_swarm.launch```. You can download this Simulink model [here](http:/).
 
-**VIDEO**
+**[Insert VIDEO Here]**
 
 For data analysis of swarm task, click [here](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-navigation-task-analysis).
