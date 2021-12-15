@@ -1,6 +1,6 @@
 Welcome to the Swarm-Fixed-Wing wiki!
 
-![](https://ibb.co/TKyXvLx)
+![](https://i.ibb.co/hX057fJ/Swarm1.jpg)
 
 If you are using this simulator within the research for your publication, please take a look at the Publications page.
 - Installation instructions of specific Gazebo versions and its ROS bindings can be found here.
