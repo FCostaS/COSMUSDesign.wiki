@@ -5,7 +5,7 @@ MATLAB 2020b works with ROS using Python 2.7 and Microsoft Visual C++ 2017, if t
 ```
 $ rosgenmsg( fullfile(strcat(pwd,'\Custom_RosMsgs')) )
 ```
-
+> Note: The rosgenmsg is introduced in R2019b, for R2017a a R2020a versions use [this package](https://www.mathworks.com/matlabcentral/fileexchange/49810-ros-toolbox-interface-for-ros-custom-messages).
 The **Custom_RosMsgs** folder contains custom messages for the control surfaces and communication network between aircraft. This command will generate a folder with the compiled messages, to be added to the MATLAB set, just execute the following commands.
 
 ```
