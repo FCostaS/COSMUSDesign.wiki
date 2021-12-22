@@ -4,7 +4,7 @@
 
 1. [Building Fixed-Wing UAV Simulator](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Building-Fixed-Wing-UAV-Simulator)
 2. [Install Custom Messages in MATLAB](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
-3. Configure Simulink/ROS communication
+3. [Configure Simulink/ROS communication](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Configure-Simulink-ROS-communication)
 
 **How to usage**
 - Waypoint task
