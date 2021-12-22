@@ -58,7 +58,7 @@ sim_time = '500'
 dt = '0.01';
 out = sim('SIL_Autopilot', 'StartTime', '0', 'StopTime', sim_time, 'FixedStep',dt);
 ```
-> Note: Make sure you have run the command ```roslaunch aircraft_gazebo cessna_swarm.launch```. You can download this Simulink model [here](http:/).
+> Note: Make sure you have run the command ```roslaunch aircraft_gazebo cessna_swarm.launch```.
 
 **[Insert VIDEO Here]**
 
