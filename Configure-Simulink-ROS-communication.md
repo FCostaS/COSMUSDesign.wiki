@@ -16,7 +16,7 @@ In Simulink, the configuration can be done directly in the graphical interface. 
 
 ![](https://i.ibb.co/ZX11Zvy/Simulink-ROS.png)
 
-The new windows is open, insert ROS Master IP.
+A new windows will open, insert ROS Master IP.
 
 ![](https://i.ibb.co/LNfY8L2/Simulink-ROS2.png)
 
