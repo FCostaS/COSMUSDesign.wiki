@@ -1,4 +1,8 @@
-First, it is necessary to define the parameters of the aircraft simulation and control algorithm. 
+First, download the project in:
+
+```git clone https://github.com/FCostaS/FixedWing-Autopilot.git```
+
+Access main.m and define the parameters of the aircraft simulation and control algorithm.
 
 ```
 %%% Waypoints parameters
@@ -47,13 +51,12 @@ p_swarm.v_ref = 39; % Speed
 p_swarm.max_a = 60; % Velocity bounds for the agents
 p_swarm.max_v = 45; % Acceleration bounds for the agents
 ```
-> Note: You can download the script example [here](http://).
 
 Now, run the simulation with command
 ```
 sim_time = '500'
 dt = '0.01';
-out = sim('Swarm', 'StartTime', '0', 'StopTime', sim_time, 'FixedStep',dt);
+out = sim('SIL_Autopilot', 'StartTime', '0', 'StopTime', sim_time, 'FixedStep',dt);
 ```
 > Note: Make sure you have run the command ```roslaunch aircraft_gazebo cessna_swarm.launch```. You can download this Simulink model [here](http:/).
 
