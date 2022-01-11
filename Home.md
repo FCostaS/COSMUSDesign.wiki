@@ -5,6 +5,6 @@ Welcome to the Fixed-Wing UAV Simulator wiki!
 The Fixed-Wing UAV Simulator is a ROS package, aimed to modeling, developing and testbed algorithms of navigation for Unmanned Aerial Vehicles (UAVs) with fixed-wing. The plataform has support for swarming applications and integration with MATLAB/Simulink. To learn how to install and use the Fixed-Wing UAV Simulator, please starter to the topics in the **How to install and configure** section of this wiki.
 
 Requisites:
-- 
-- 
--
+- Ubuntu 14.04 LTS (or higher)
+- ROS Melodic (or higher)
+- Gazebo 9 (or higher)
