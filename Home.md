@@ -8,4 +8,4 @@ Requisites:
 - Ubuntu 14.04 LTS (or higher)
 - ROS Melodic (or higher)
 - Gazebo 9 (or higher)
-- [Visual Studio 2017](https://my.visualstudio.com/Downloads?q=Visual%20Studio%202017)
+- [C++ Compiler via Visual Studio Community 2017](https://my.visualstudio.com/Downloads?q=Visual%20Studio%202017)
