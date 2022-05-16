@@ -9,4 +9,5 @@ Requisites:
 - ROS Melodic (or higher)
 - Gazebo 9 (or higher)
 - [Microsoft Visual C++ 2017](https://my.visualstudio.com/Downloads?q=Visual%20Studio%202017)
-- Python v2.7 
+- Python v2.7
+- CMake v3.15.5 (or higher)
