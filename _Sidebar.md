@@ -7,7 +7,7 @@
 3. [Configure Simulink/ROS communication](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Configure-ROS-Communication-between-Simulink-and-Ubuntu)
 
 **How to usage**
-- Waypoint task
+- [Waypoint task](https://github.com/FCostaS/COSMUSDesign/wiki/Waypoint-task)
 - [Swarm simulation example](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-simulation-example)
 - [Swarm navigation task analysis](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Swarm-navigation-task-analysis)
 
