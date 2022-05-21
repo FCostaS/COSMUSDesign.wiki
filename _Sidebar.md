@@ -1,10 +1,10 @@
 [Home](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki)
 
 **How to install and configure**
-
-1. [Building Fixed-Wing UAV Simulator](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Building-Fixed-Wing-UAV-Simulator)
-2. [Install Custom Messages in MATLAB](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
-3. [Configure Simulink/ROS communication](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Configure-ROS-Communication-between-Simulink-and-Ubuntu)
+1. Project organization
+2. [Building Fixed-Wing UAV Simulator](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Building-Fixed-Wing-UAV-Simulator)
+3. [Install Custom Messages in MATLAB](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Install-Custom-Messages)
+4. [Configure Simulink/ROS communication](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Configure-ROS-Communication-between-Simulink-and-Ubuntu)
 
 **How to usage**
 - [Waypoint task](https://github.com/FCostaS/COSMUSDesign/wiki/Waypoint-task)
