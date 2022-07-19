@@ -1,4 +1,4 @@
-Welcome to the Fixed-Wing UAV Simulator wiki!
+Welcome to the COSMUS Design wiki!
 
 ![](https://i.ibb.co/hX057fJ/Swarm1.jpg)
 
