@@ -15,4 +15,13 @@ Requisites:
 
 Project Structuring Paths
 
-- COSMUS_
+- [COSMUS_communication](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_communication)
+
+-- Source code for merging odometry information into ROS topics, which will be sent to MATLAB.
+
+- [COSMUS_description](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_description)
+- [COSMUS_gazebo](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_gazebo)
+- [COSMUS_messages](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_messages)
+- [COSMUS_models](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_models)
+- [COSMUS_plugins](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_plugins)
+- [COSMUS_gnc]() 
