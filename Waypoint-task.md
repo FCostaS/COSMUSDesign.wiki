@@ -3,6 +3,6 @@ If you want to analyse the performance of a single Cessna 172 during the navigat
 ```
 $ roslaunch cosmus_gazebo cessna172_spawn.launch
 ```
-And run, in Simulink, the model and parameters script in the "COSMUS_gnc/Cessna172" folder. 
+And run, in Simulink, the model and parameters script start_Cessna172.m in the "COSMUS_gnc/Cessna172" folder. 
 
 ## 
