@@ -13,7 +13,7 @@ The COSMUS Design is a ROS package, aimed to modeling, developing and testbed al
 - [Python v2.7](https://www.python.org/download/releases/2.7/)
 - [CMake v3.15.5 (or higher)](https://cmake.org/download/)
 
-## Project Structuring Paths
+## Project Structuring Paths (ROS Package)
 
 - [COSMUS_communication](https://github.com/FCostaS/COSMUSDesign/tree/main/COSMUS_communication)
 
