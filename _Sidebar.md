@@ -14,7 +14,7 @@
 **How to add**
 - [Insert a new UAV in Swarm Simulation](https://github.com/FCostaS/Swarm-Fixed-Wing/wiki/Add-a-new-UAV-in-Swarm-Fixed-Wing)
 
-**Technical Parameters **
+**Technical Parameters**
 - [Cessna 172C Aerodynamics](https://github.com/FCostaS/COSMUSDesign/wiki/Cessna-172C-Aerodynamics)
 
 **More information**
