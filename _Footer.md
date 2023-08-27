@@ -12,11 +12,46 @@
 | XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
 
 ### 3. Left Flap
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 4. Right Aileron
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 5. Right Flap
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 6. Elevators
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 7. Rudder
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 8. Propeller
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 9. Front Wheel
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 10. Rear Left Wheel
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
+
 ### 11. Rear Right Wheel
+| Moment of Inertia (kg m²)         | Mass (kg) |
+| --------------------------                          |  ------   |
+| XX = <br> YY =  <br> ZZ = <br> XY = <br> XZ = <br> YZ = |  |
