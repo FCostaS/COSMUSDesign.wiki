@@ -1,5 +1,7 @@
 
 ## Cessna 172C
+All the internal specifications of Cessna 172 have been extracted and adapted from
+[JSBSim - Cessna C-172](https://github.com/tridge/jsbsim/blob/master/aircraft/c172p/c172p.xml). This model was created using publicly available data, publicly available technical reports, textbooks, and guesses. It contains no proprietary or restricted data. If this model has been validated at all, it would be only to the extent that it seems to "fly right", and that it possibly complies with published, publicly known, performance data (maximum speed, endurance, etc.). Thus, this model is meant for educational and entertainment purposes only. This simulation model is not endorsed by the manufacturer. This model is not to be sold.
 
 ### 1. Body
 | Moment of Inertia (kg m²)         | Mass (kg) |
