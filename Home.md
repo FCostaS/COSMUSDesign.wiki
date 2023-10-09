@@ -6,7 +6,7 @@ The COSMUS Design is a ROS package, aimed to modeling, developing and testbed al
 
 ## Requisites:
 - MATLAB 2020b (or higher)
-- Ubuntu 14.04 LTS (or higher)
+- Ubuntu 18.04 LTS (or higher)
 - ROS Melodic (or higher)
 - Gazebo 9 (or higher)
 - [Microsoft Visual C++ 2017](https://my.visualstudio.com/Downloads?q=Visual%20Studio%202017)
