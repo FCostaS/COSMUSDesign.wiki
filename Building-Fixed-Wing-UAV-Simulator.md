@@ -37,6 +37,8 @@ $ echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
 ```
 
+_NOTE: The Wi-Fi plugin module is not available for this version yet._
+
 ## Ubuntu 20.04 with ROS Noetic and Gazebo 11
 
 To use the code developed and stored in this repository some preliminary actions are needed. They are listed below. The ROS Noetic is a version of ROS for Ubuntu Focal Fossa.
