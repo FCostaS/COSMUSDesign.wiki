@@ -37,7 +37,7 @@ $ echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
 ```
 
-_NOTE: The Wi-Fi plugin module is not available for this version yet._
+_NOTE: The Wi-Fi plugin module is not work in this Ubuntu version yet._
 
 ## Ubuntu 20.04 with ROS Noetic and Gazebo 11
 
